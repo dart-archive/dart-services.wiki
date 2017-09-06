@@ -10,6 +10,7 @@ Define the environment variables (update {KEY_PATH} to be the path to your key a
 export DATASTORE_EMULATOR_HOST=localhost:8081
 export GCLOUD_KEY={KEY_PATH}.json
 export GCLOUD_PROJECT={CLOUD_PROJECT}
+```
 
 Update the local packages
 ```
